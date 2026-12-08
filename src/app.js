@@ -112,6 +112,11 @@ function createApp() {
     res.json(cartSummary());
   });
 
+  app.get("/api/categories", (req, res) => {
+  const categories = [...new Set(products.map((p) => p.category))];
+  res.json(categories);
+});
+
 
   return app;
 }
