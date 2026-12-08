@@ -1,6 +1,6 @@
 # ArtiShop
 
-Boutique en ligne de produits artisanaux marocains. Projet fil rouge du cours DevOps.
+Boutique en ligne de produits artisanaux marocains. Projet fil rouge du cours DevOps..
 
 ## Fonctionnalités
 
