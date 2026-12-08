@@ -113,9 +113,11 @@ function createApp() {
   });
 
   app.get("/api/categories", (req, res) => {
-  const categories = [...new Set(products.map((p) => p.category))];
-  res.json(categories);
-});
+    const categories = [...new Set(products.map((p) => p.category))].sort(
+      (a, b) => a.localeCompare(b, "fr")
+    );
+    res.json(categories);
+  });
 
 
   return app;
