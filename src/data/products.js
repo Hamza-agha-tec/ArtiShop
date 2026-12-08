@@ -62,7 +62,22 @@ const products = [
     price: 350,
     stock: 6,
     description: "Pouf rond en cuir brodé à la main, livré non rembourré."
-  } 
+  },
+  {
+  id: 7,
+  name: "Plateau en zellige de Fès",
+  category: "Poterie",
+  price: 280,
+  stock: 4,
+  description: "Plateau en zellige assemblé à la main."
+}, {
+  id: 7,
+  name: "Tajine décoré de Safi",
+  category: "Poterie",
+  price: 190,
+  stock: 10,
+  description: "Tajine en terre cuite décoré à la main, pièce de Safi."
+} 
 ];
 
 module.exports = products;
